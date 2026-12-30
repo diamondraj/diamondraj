@@ -24,7 +24,7 @@
 
 <p align="center">
   <img src="./assets/index.svg" alt="Profile reference · B.E. in EEE, graduating in 2027 · Bengaluru, India · Open to software, AI and data science internships.">
-  <img src="./assets/activity.svg" alt="Activity log · Edutainer internship offer, Cognifyz data science internship, Oracle Generative AI certification and Bleep Education internship.">
+  <a href="https://github.com/diamondraj#js-contribution-activity"><img src="./assets/activity.svg" alt="Activity log · Edutainer internship offer, Cognifyz data science internship, Oracle Generative AI certification and Bleep Education internship. Open my GitHub contributions."></a>
 </p>
 
 <p align="center">
@@ -57,7 +57,7 @@ I’m a final-year electrical and electronics engineering student at Sir M. Visv
 
 I use Python, Java, C, C++, SQL, React, Next.js, Node.js, FastAPI, MySQL, MongoDB, Power BI, MATLAB and Simulink. I’ve solved 100+ LeetCode problems in Java.
 
-[Public activity](https://github.com/diamondraj?tab=overview#contribution-activity) · [All repositories](https://github.com/diamondraj?tab=repositories)
+[Public activity](https://github.com/diamondraj#js-contribution-activity) · [All repositories](https://github.com/diamondraj?tab=repositories)
 
 </details>
 
