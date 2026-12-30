@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="784" height="47" viewBox="0 0 784 47" role="img" aria-labelledby="title desc">
+<title id="title">End of manual</title>
+<desc id="desc">diamondraj@github · git status</desc>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace">
+<rect x="0.5" y="0.5" width="783" height="46" rx="10" fill="#0d1117" stroke="#273342"/>
+<text x="19" y="28" fill="#39e3a0" font-size="12.1" font-weight="700">diamondraj</text>
+<text x="92" y="28" fill="#94a2b2" font-size="12.1">@</text>
+<text x="99.3" y="28" fill="#39e3a0" font-size="12.1" font-weight="700">github</text>
+<text x="143" y="28" fill="#55b6ff" font-size="12.1">:~$</text>
+<text x="175" y="28" fill="#ccd6e0" font-size="12.1">git status</text>
+<rect x="257" y="17.5" width="7.5" height="13" rx="0.9" fill="#39e3a0" stroke="none"/>
+<text x="765" y="28" fill="#94a2b2" font-size="10.6" font-weight="500" letter-spacing="0.9" text-anchor="end">END OF MANUAL</text>
+</g>
+</svg>
