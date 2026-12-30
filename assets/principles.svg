@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="388" height="216" viewBox="0 0 388 216" role="img" aria-labelledby="title desc">
+<title id="title">ENGINEERING PRINCIPLES</title>
+<desc id="desc">How I approach transcripts, simulations and maintainable projects.</desc>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace">
+<rect x="0.5" y="0.5" width="387" height="215" rx="10" fill="#0d1117" stroke="#273342"/>
+<path transform="translate(19 20) scale(0.71)" d="M9 17c0-3-4-4-4-8a7 7 0 0 1 14 0c0 4-4 5-4 8Zm1 3h4m-3 2h2" fill="none" stroke="#39e3a0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="45" y="34" fill="#39e3a0" font-size="13.8" font-weight="700" letter-spacing="0.55">ENGINEERING PRINCIPLES</text>
+<text x="20" y="65" fill="#39e3a0" font-size="15" font-weight="700">›</text>
+<text x="37" y="65" fill="#ecf2f8" font-size="11.9" font-weight="500">Start with a question.</text>
+<text x="37" y="80.5" fill="#94a2b2" font-size="10.6">→ What did I agree to do in the meeting?</text>
+<text x="20" y="104" fill="#39e3a0" font-size="15" font-weight="700">›</text>
+<text x="37" y="104" fill="#ecf2f8" font-size="11.9" font-weight="500">Trace the data.</text>
+<text x="37" y="119.5" fill="#94a2b2" font-size="10.6">→ Follow audio from the browser to the model.</text>
+<text x="20" y="143" fill="#39e3a0" font-size="15" font-weight="700">›</text>
+<text x="37" y="143" fill="#ecf2f8" font-size="11.9" font-weight="500">Set a stopping condition.</text>
+<text x="37" y="158.5" fill="#94a2b2" font-size="10.6">→ Stop balancing at a gap of one point or less.</text>
+<text x="20" y="182" fill="#39e3a0" font-size="15" font-weight="700">›</text>
+<text x="37" y="182" fill="#ecf2f8" font-size="11.9" font-weight="500">Update shared files in one place.</text>
+<text x="37" y="197.5" fill="#94a2b2" font-size="10.6">→ Every résumé link points to the same folder.</text>
+</g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="388" height="282" viewBox="0 0 388 282" role="img" aria-labelledby="title desc">
+<title id="title">AI Code Assistant</title>
+<desc id="desc">An AI tool for debugging code and exploring public GitHub repositories. Explain · Debug · Optimize.</desc>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace">
+<rect x="0.5" y="0.5" width="387" height="281" rx="10" fill="#121922" stroke="#273342"/>
+<rect x="18" y="18" width="45" height="45" rx="9" fill="#0e222e" stroke="#203745"/>
+<path transform="translate(29 29) scale(0.96)" d="m6.5 6-5 6 5 6m11-12 5 6-5 6m-4-15-3 18" fill="none" stroke="#55b6ff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="76" y="34" fill="#ecf2f8" font-size="15.35" font-weight="700" letter-spacing="-0.42">AI Code Assistant</text>
+<text x="355" y="33" fill="#55b6ff" font-size="10.5" font-weight="500" text-anchor="end">repo</text>
+<path transform="translate(358 23) scale(0.5)" d="M6 18 18 6M6 6h12v12" fill="none" stroke="#55b6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="76" y="54" fill="#ccd6e0" font-size="11.8">An AI tool for debugging code and</text>
+<text x="76" y="70" fill="#ccd6e0" font-size="11.8">exploring public GitHub repositories.</text>
+<path d="M18 85L370 85" stroke="#202c39"/>
+<text x="18" y="108" fill="#39e3a0" font-size="10.45" font-weight="700" letter-spacing="0.55">CODE</text>
+<text x="89" y="108" fill="#ccd6e0" font-size="11.4">LangChain sends a code snippet and your</text>
+<text x="89" y="123.35" fill="#ccd6e0" font-size="11.4">chosen task to a model through</text>
+<text x="89" y="138.7" fill="#ccd6e0" font-size="11.4">OpenRouter.</text>
+<text x="18" y="161" fill="#39e3a0" font-size="10.45" font-weight="700" letter-spacing="0.55">GITHUB</text>
+<text x="89" y="161" fill="#ccd6e0" font-size="11.4">Paste a repository URL to inspect its</text>
+<text x="89" y="176.35" fill="#ccd6e0" font-size="11.4">metadata through the GitHub REST API.</text>
+<text x="18" y="214" fill="#39e3a0" font-size="10.45" font-weight="700" letter-spacing="0.55">MODES</text>
+<text x="89" y="214" fill="#ffc352" font-size="11.4">Explain · Debug · Optimize</text>
+<rect x="18" y="241" width="58" height="22" rx="6" fill="#0e222e" stroke="#203745"/>
+<text x="47" y="255.7" fill="#ccd6e0" font-size="10.25" text-anchor="middle">Next.js</text>
+<rect x="82" y="241" width="58" height="22" rx="6" fill="#0e222e" stroke="#203745"/>
+<text x="111" y="255.7" fill="#ccd6e0" font-size="10.25" text-anchor="middle">Node.js</text>
+<rect x="146" y="241" width="71" height="22" rx="6" fill="#0e222e" stroke="#203745"/>
+<text x="181.5" y="255.7" fill="#ccd6e0" font-size="10.25" text-anchor="middle">LangChain</text>
+<rect x="223" y="241" width="77" height="22" rx="6" fill="#0e222e" stroke="#203745"/>
+<text x="261.5" y="255.7" fill="#ccd6e0" font-size="10.25" text-anchor="middle">OpenRouter</text>
+</g>
+</svg>

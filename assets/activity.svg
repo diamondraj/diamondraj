@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="388" height="240" viewBox="0 0 388 240" role="img" aria-labelledby="title desc">
+<title id="title">ACTIVITY LOG</title>
+<desc id="desc">Selected milestones in software, data science and engineering.</desc>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace">
+<rect x="0.5" y="0.5" width="387" height="239" rx="10" fill="#0d1117" stroke="#273342"/>
+<path transform="translate(19 20) scale(0.71)" d="M14 2 3 14h8l-1 8 11-12h-8Z" fill="none" stroke="#39e3a0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="45" y="34" fill="#39e3a0" font-size="13.8" font-weight="700" letter-spacing="0.55">ACTIVITY LOG</text>
+<text x="45" y="51" fill="#94a2b2" font-size="10.7" font-style="italic">experience and certifications</text>
+<path d="M25 78L25 201" stroke="#202c39"/>
+<circle cx="25" cy="78" r="5.5" fill="#0d1117"/>
+<circle cx="25" cy="78" r="3.25" fill="#39e3a0"/>
+<text x="40" y="82" fill="#ecf2f8" font-size="11.9" font-weight="500" letter-spacing="-0.15">Junior Software Developer</text>
+<text x="40" y="98" fill="#94a2b2" font-size="10.85">Edutainer · Internship offer</text>
+<text x="367" y="82" fill="#94a2b2" font-size="10.6" text-anchor="end">Dec 2026</text>
+<circle cx="25" cy="119" r="5.5" fill="#0d1117"/>
+<circle cx="25" cy="119" r="3.25" fill="#2ddac4"/>
+<text x="40" y="123" fill="#ecf2f8" font-size="11.9" font-weight="500" letter-spacing="-0.15">Data Science Intern</text>
+<text x="40" y="139" fill="#94a2b2" font-size="10.85">Cognifyz Technologies</text>
+<text x="367" y="123" fill="#94a2b2" font-size="10.6" text-anchor="end">Oct–Nov 2026</text>
+<circle cx="25" cy="160" r="5.5" fill="#0d1117"/>
+<circle cx="25" cy="160" r="3.25" fill="#2ddac4"/>
+<text x="40" y="164" fill="#ecf2f8" font-size="11.9" font-weight="500" letter-spacing="-0.15">Generative AI Professional</text>
+<text x="40" y="180" fill="#94a2b2" font-size="10.85">Oracle Cloud Infrastructure</text>
+<text x="367" y="164" fill="#94a2b2" font-size="10.6" text-anchor="end">Sep 2026</text>
+<circle cx="25" cy="201" r="5.5" fill="#0d1117"/>
+<circle cx="25" cy="201" r="3.25" fill="#2ddac4"/>
+<text x="40" y="205" fill="#ecf2f8" font-size="11.9" font-weight="500" letter-spacing="-0.15">Digital Marketing Intern</text>
+<text x="40" y="221" fill="#94a2b2" font-size="10.85">Bleep Education LLP</text>
+<text x="367" y="205" fill="#94a2b2" font-size="10.6" text-anchor="end">Apr–May 2026</text>
+</g>
+</svg>

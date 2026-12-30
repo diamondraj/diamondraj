@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="388" height="715" viewBox="0 0 388 715" role="img" aria-labelledby="title desc">
+<title id="title">Diamond Tirthankar Raj · @diamondraj</title>
+<desc id="desc">Final-year Electrical and Electronics Engineering student at Sir MVIT in Bengaluru. Software engineering, applied AI and data science. Open to internships.</desc>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace">
+<rect x="0.5" y="0.5" width="387" height="714" rx="10" fill="#0d1117" stroke="#273342"/>
+<text x="19" y="32" fill="#2ddac4" font-size="11" font-weight="500" letter-spacing="0.55">DIAMONDRAJ(1)</text>
+<rect x="216" y="16" width="153" height="23" rx="12" fill="#0d261f" stroke="#239b6b"/>
+<circle cx="228" cy="27.5" r="3.1" fill="#39e3a0"/>
+<text x="239" y="31" fill="#39e3a0" font-size="10.1" font-weight="500" letter-spacing="0.35">OPEN TO INTERNSHIPS</text>
+<path d="M19 51L369 51" stroke="#202c39"/>
+<text x="17" y="108" fill="#36d899" font-size="51" font-weight="700" letter-spacing="-1">DIAMONDRAJ</text>
+<text x="19" y="136" fill="#ecf2f8" font-size="16" font-weight="600" letter-spacing="-0.2">Diamond Tirthankar Raj</text>
+<text x="19" y="160" fill="#ccd6e0" font-size="12" letter-spacing="-0.18">Software Engineering · Applied AI · Data Science</text>
+<path d="M19 176L369 176" stroke="#202c39"/>
+<text x="19" y="202" fill="#39e3a0" font-size="12.5" font-weight="700" letter-spacing="0.55">NAME</text>
+<text x="31" y="223" fill="#ccd6e0" font-size="12.2">Final-year B.E. student in Electrical and</text>
+<text x="31" y="239.5" fill="#ccd6e0" font-size="12.2">Electronics Engineering at Sir MVIT,</text>
+<text x="31" y="256" fill="#ccd6e0" font-size="12.2">Bengaluru. Class of 2027.</text>
+<text x="19" y="281" fill="#39e3a0" font-size="12.5" font-weight="700" letter-spacing="0.55">SYNOPSIS</text>
+<rect x="31" y="291" width="338" height="32" rx="6" fill="#121922" stroke="#202c39"/>
+<text x="42" y="311" fill="#94a2b2" font-size="12">$</text>
+<text x="56" y="311" fill="#39e3a0" font-size="12" font-weight="600">diamondraj</text>
+<text x="137" y="311" fill="#2ddac4" font-size="12">[--web] [--ai]</text>
+<text x="248" y="311" fill="#ffc352" font-size="12">&lt;project&gt;</text>
+<text x="19" y="349" fill="#39e3a0" font-size="12.5" font-weight="700" letter-spacing="0.55">DESCRIPTION</text>
+<text x="31" y="370" fill="#ccd6e0" font-size="12.1">I build tools for meeting notes and code</text>
+<text x="31" y="386.6" fill="#ccd6e0" font-size="12.1">review. For my final-year project, my team</text>
+<text x="31" y="403.2" fill="#ccd6e0" font-size="12.1">simulated a four-cell battery pack with one</text>
+<text x="31" y="419.8" fill="#ccd6e0" font-size="12.1">inductor for active cell balancing.</text>
+<path d="M19 438L369 438" stroke="#202c39"/>
+<text x="19" y="462" fill="#39e3a0" font-size="12.5" font-weight="700" letter-spacing="0.55">OPTIONS</text>
+<text x="87" y="462" fill="#94a2b2" font-size="11.2">(stack)</text>
+<path transform="translate(19 481) scale(0.63)" d="m7 6-6 6 6 6m10-12 6 6-6 6" fill="none" stroke="#55b6ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="42" y="493" fill="#94a2b2" font-size="11.15">--lang</text>
+<text x="110" y="493" fill="#ecf2f8" font-size="11.95">Python · Java · C · C++ · SQL</text>
+<path transform="translate(19 512) scale(0.63)" d="m2 7 10-5 10 5-10 5ZM2 12l10 5 10-5M2 17l10 5 10-5" fill="none" stroke="#55b6ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="42" y="524" fill="#94a2b2" font-size="11.15">--web</text>
+<text x="110" y="524" fill="#ecf2f8" font-size="11.95">React · Next.js · Node.js</text>
+<path transform="translate(19 543) scale(0.63)" d="M5 3h14a2 2 0 0 1 2 2v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a2 2 0 0 1 2-2ZM4 14h16a1 1 0 0 1 1 1v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4a1 1 0 0 1 1-1ZM7 6.5h1M7 17.5h1" fill="none" stroke="#55b6ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="42" y="555" fill="#94a2b2" font-size="11.15">--api</text>
+<text x="110" y="555" fill="#ecf2f8" font-size="11.95">FastAPI · REST · WebSockets</text>
+<path transform="translate(19 574) scale(0.63)" d="M10 3q.9 8.2 8 9-7.1.8-8 9-.9-8.2-8-9 7.1-.8 8-9ZM19 2v6m-3-3h6m-3 11v4m-2-2h4" fill="none" stroke="#55b6ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="42" y="586" fill="#94a2b2" font-size="11.15">--ai</text>
+<text x="110" y="586" fill="#ecf2f8" font-size="11.95">Whisper · Ollama · LangChain</text>
+<path transform="translate(19 605) scale(0.63)" d="M4 6c0-5 16-5 16 0S4 11 4 6Zm0 0v12c0 5 16 5 16 0V6M4 12c0 5 16 5 16 0" fill="none" stroke="#55b6ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="42" y="617" fill="#94a2b2" font-size="11.15">--data</text>
+<text x="110" y="617" fill="#ecf2f8" font-size="11.95">MySQL · MongoDB · Power BI</text>
+<path transform="translate(19 636) scale(0.63)" d="M1 12h5l3-9 5 18 3-9h6" fill="none" stroke="#55b6ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="42" y="648" fill="#94a2b2" font-size="11.15">--sim</text>
+<text x="110" y="648" fill="#ecf2f8" font-size="11.95">MATLAB · Simulink · Simscape</text>
+<path transform="translate(19 667) scale(0.63)" d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10" fill="none" stroke="#55b6ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="42" y="679" fill="#94a2b2" font-size="11.15">--tools</text>
+<text x="110" y="679" fill="#ecf2f8" font-size="11.95">Git · GitHub · Vercel</text>
+</g>
+</svg>

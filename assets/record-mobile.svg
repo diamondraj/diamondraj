@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="388" height="254" viewBox="0 0 388 254" role="img" aria-labelledby="title desc">
+<title id="title">Education, credentials and interests</title>
+<desc id="desc">Sir M. Visvesvaraya Institute of Technology. Oracle Cloud certifications. Interests in AI, data and energy storage.</desc>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace">
+<rect x="0.5" y="0.5" width="387" height="253" rx="10" fill="#0d1117" stroke="#273342"/>
+<path transform="translate(20 16) scale(0.67)" d="m1 8 11-5 11 5-11 5Zm4 2v6q7 6 14 0v-6m3-2v8" fill="none" stroke="#39e3a0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="44" y="29" fill="#39e3a0" font-size="12.35" font-weight="700" letter-spacing="0.55">EDUCATION</text>
+<text x="44" y="49" fill="#ccd6e0" font-size="12.2">Sir MVIT · Bengaluru</text>
+<text x="44" y="66.5" fill="#ccd6e0" font-size="12.2">Electrical &amp; Electronics</text>
+<path d="M20 86L368 86" stroke="#202c39"/>
+<path transform="translate(20 98) scale(0.67)" d="M17.5 8a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0ZM8 12l-2 9 6-3 6 3-2-9" fill="none" stroke="#39e3a0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="44" y="111" fill="#39e3a0" font-size="12.35" font-weight="700" letter-spacing="0.55">CERTIFICATIONS</text>
+<text x="44" y="131" fill="#ccd6e0" font-size="12.2">Oracle · AI Foundations</text>
+<text x="44" y="148.5" fill="#ccd6e0" font-size="12.2">Generative AI Professional</text>
+<path d="M20 168L368 168" stroke="#202c39"/>
+<path transform="translate(20 180) scale(0.67)" d="M5 8v8M19 8v2c0 6-14 1-14 7M8 5a3 3 0 1 1-6 0 3 3 0 1 1 6 0Zm14 0a3 3 0 1 1-6 0 3 3 0 1 1 6 0ZM8 19a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z" fill="none" stroke="#ffc352" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="44" y="193" fill="#ffc352" font-size="12.35" font-weight="700" letter-spacing="0.55">INTERESTS</text>
+<text x="44" y="213" fill="#ccd6e0" font-size="12.2">Developer tools · Speech AI</text>
+<text x="44" y="230.5" fill="#ccd6e0" font-size="12.2">Battery management systems</text>
+</g>
+</svg>

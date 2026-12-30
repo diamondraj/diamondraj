@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="784" height="52" viewBox="0 0 784 52" role="img" aria-labelledby="title desc">
+<title id="title">Engineering logbook</title>
+<desc id="desc">Four selected projects. Each card links to a repository or project.</desc>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace">
+<rect x="0.5" y="0.5" width="783" height="51" rx="10" fill="#0d1117" stroke="#273342"/>
+<path transform="translate(20 16.5) scale(0.79)" d="M2.5 6a2 2 0 0 1 2-2h5l2.3 2.6h7.7a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2h-15a2 2 0 0 1-2-2Z" fill="none" stroke="#39e3a0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="48" y="32" fill="#39e3a0" font-size="15.6" font-weight="700" letter-spacing="0.55">ENGINEERING LOGBOOK</text>
+<text x="266" y="31" fill="#94a2b2" font-size="11.3" font-style="italic">selected projects</text>
+<text x="763" y="31" fill="#94a2b2" font-size="10.5" font-weight="500" letter-spacing="0.8" text-anchor="end">04 ENTRIES</text>
+</g>
+</svg>
