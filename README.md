@@ -1,41 +1,41 @@
 <p align="center">
   <picture>
     <source media="(max-width: 700px)" srcset="./assets/manual-mobile.svg">
-    <img src="./assets/manual.svg" alt="Diamond Tirthankar Raj (@diamondraj) · Final-year electrical and electronics engineering student at Sir MVIT in Bengaluru. I build tools for meeting notes and code review. Open to internships.">
+    <img src="./assets/manual.svg" width="100%" alt="Diamond Tirthankar Raj (@diamondraj) · Final-year electrical and electronics engineering student at Sir MVIT in Bengaluru. I build tools for meeting notes and code review. Open to internships.">
   </picture>
 </p>
 
 <p align="center">
   <picture>
     <source media="(max-width: 700px)" srcset="./assets/logbook-mobile.svg">
-    <img src="./assets/logbook.svg" alt="Engineering logbook · Four selected projects">
+    <img src="./assets/logbook.svg" width="100%" alt="Engineering logbook · Four selected projects">
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/diamondraj/StandNote-AI"><img src="./assets/standnote.svg" alt="StandNote.AI — Live meeting transcripts and follow-up notes in a Chrome extension. Summary · Action items · Insights."></a>
-  <a href="https://github.com/diamondraj/AI-ASSISSTANT-AI-Developer-Tool"><img src="./assets/assistant.svg" alt="AI Code Assistant — An AI tool for debugging code and exploring public GitHub repositories. Explain · Debug · Optimize."></a>
+  <a href="https://github.com/diamondraj/StandNote-AI"><img src="./assets/standnote.svg" width="49%" alt="StandNote.AI — Live meeting transcripts and follow-up notes in a Chrome extension. Summary · Action items · Insights."></a>
+  <a href="https://github.com/diamondraj/AI-ASSISSTANT-AI-Developer-Tool"><img src="./assets/assistant.svg" width="49%" alt="AI Code Assistant — An AI tool for debugging code and exploring public GitHub repositories. Explain · Debug · Optimize."></a>
 </p>
 
 <p align="center">
-  <a href="https://diamond-raj.vercel.app/#projects"><img src="./assets/battery.svg" alt="EV Battery Management — A battery monitor and a four-cell balancing model for electric vehicles. 60 → 0.98 percentage points."></a>
-  <a href="https://diamond-raj.vercel.app/"><img src="./assets/portfolio.svg" alt="Developer Portfolio — An interactive look at my software and electrical engineering work. Vercel · diamond-raj.vercel.app."></a>
+  <a href="https://diamond-raj.vercel.app/#projects"><img src="./assets/battery.svg" width="49%" alt="EV Battery Management — A battery monitor and a four-cell balancing model for electric vehicles. 60 → 0.98 percentage points."></a>
+  <a href="https://diamond-raj.vercel.app/"><img src="./assets/portfolio.svg" width="49%" alt="Developer Portfolio — An interactive look at my software and electrical engineering work. Vercel · diamond-raj.vercel.app."></a>
 </p>
 
 <p align="center">
-  <img src="./assets/index.svg" alt="Profile reference · B.E. in EEE, graduating in 2027 · Bengaluru, India · Open to software, AI and data science internships.">
-  <a href="https://github.com/diamondraj#js-contribution-activity"><img src="./assets/activity.svg" alt="Activity log · Edutainer internship offer, Cognifyz data science internship, Oracle Generative AI certification and Bleep Education internship. Open my GitHub contributions."></a>
+  <img src="./assets/index.svg" width="49%" alt="Profile reference · B.E. in EEE, graduating in 2027 · Bengaluru, India · Open to software, AI and data science internships.">
+  <a href="https://github.com/diamondraj#js-contribution-activity"><img src="./assets/activity.svg" width="49%" alt="Activity log · Edutainer internship offer, Cognifyz data science internship, Oracle Generative AI certification and Bleep Education internship. Open my GitHub contributions."></a>
 </p>
 
 <p align="center">
-  <img src="./assets/principles.svg" alt="Engineering principles · Start with a question, trace the data, set a stopping condition and update shared files in one place.">
-  <a href="https://github.com/diamondraj/leetcode-company-wise-problems"><img src="./assets/practice.svg" alt="DSA progress · 100+ LeetCode problems solved using Java. Open the company-wise problem collection."></a>
+  <img src="./assets/principles.svg" width="49%" alt="Engineering principles · Start with a question, trace the data, set a stopping condition and update shared files in one place.">
+  <a href="https://github.com/diamondraj/leetcode-company-wise-problems"><img src="./assets/practice.svg" width="49%" alt="DSA progress · 100+ LeetCode problems solved using Java. Open the company-wise problem collection."></a>
 </p>
 
 <p align="center">
   <picture>
     <source media="(max-width: 700px)" srcset="./assets/record-mobile.svg">
-    <img src="./assets/record.svg" alt="Sir MVIT · Oracle AI Foundations and Generative AI Professional · Developer tools, speech AI and battery management systems.">
+    <img src="./assets/record.svg" width="100%" alt="Sir MVIT · Oracle AI Foundations and Generative AI Professional · Developer tools, speech AI and battery management systems.">
   </picture>
 </p>
 
@@ -64,6 +64,6 @@ I use Python, Java, C, C++, SQL, React, Next.js, Node.js, FastAPI, MySQL, MongoD
 <p align="center">
   <picture>
     <source media="(max-width: 700px)" srcset="./assets/prompt-mobile.svg">
-    <img src="./assets/prompt.svg" alt="diamondraj@github · End of manual">
+    <img src="./assets/prompt.svg" width="100%" alt="diamondraj@github · End of manual">
   </picture>
 </p>
